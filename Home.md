@@ -1,4 +1,4 @@
-```
+```yaml
 Syntax:
   Events:
     PlayerRangeStateChangeEvent:
